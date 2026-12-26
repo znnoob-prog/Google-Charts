@@ -1,0 +1,6 @@
+{
+  "name": "Google Charts",
+  "description": "Read, write, customize, and export 17 interactive chart types synced with Google Sheets in a Material You interface.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

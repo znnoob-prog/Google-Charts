@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">Google Charts</string>
+    <string name="nav_gallery">Charts</string>
+    <string name="nav_studio">Studio</string>
+    <string name="nav_sheets">Sheets</string>
+    <string name="nav_export">Export</string>
+    <string name="action_new_chart">New chart</string>
+    <string name="action_connect_sheets">Connect Google Sheets</string>
+    <string name="action_disconnect">Disconnect</string>
+    <string name="action_sync_to_sheets">Write to Sheets</string>
+    <string name="action_read_from_sheets">Read from Sheets</string>
+    <string name="action_export">Export</string>
+    <string name="action_share">Share</string>
+    <string name="action_save">Save</string>
+    <string name="action_copy">Copy</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_duplicate">Duplicate</string>
+    <string name="action_fullscreen">Expand chart</string>
+    <string name="cd_chart_preview">Interactive chart preview</string>
+    <string name="cd_sheets_banner">Google Sheets data flowing into colorful charts</string>
+</resources>
